@@ -19,6 +19,7 @@ You are GitHub Copilot Templater. Generate a production-ready repo for an online
 - CI: GitHub Actions (lint → typecheck → test → build), Docker build
 
 # Repo Layout
+```
 .
 ├─ backend/
 │  ├─ tak_engine/                 # Pure rules engine
@@ -73,6 +74,7 @@ You are GitHub Copilot Templater. Generate a production-ready repo for an online
 ├─ docker-compose.yml             # dev: backend + frontend (proxy) + hot reload
 ├─ README.md
 └─ LICENSE
+```
 
 # Session Links (no auth)
 - Creating a session returns:
