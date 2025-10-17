@@ -1,0 +1,40 @@
+[project]
+name = "tak-backend"
+version = "0.1.0"
+description = "FastAPI backend for online Tak"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.105.0",
+    "uvicorn[standard]>=0.24.0",
+    "sqlmodel>=0.0.14",
+    "alembic>=1.12.0",
+    "pydantic>=2.5.0",
+    "typing-extensions>=4.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "httpx>=0.25",
+    "ruff>=0.1.7",
+    "black>=23.11",
+    "mypy>=1.7",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [
+    "backend"
+]
+asyncio_mode = "auto"
+
+[tool.coverage.run]
+source = ["app", "tak_engine"]
+branch = true
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.black]
+target-version = ['py311']
+line-length = 100
